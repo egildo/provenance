@@ -1,9 +1,4 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-    <img src="assets/logo.svg" alt="Provenance" width="360">
-  </picture>
-</p>
+<p align="center"><img src="docs/logo.svg" alt="Provenance" width="360"></p>
 
 <p align="center">
   <strong>Every byte of rendered output, traced back to the exact file, version, and byte range that produced it.</strong>
